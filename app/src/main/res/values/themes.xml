@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Gemma4LiteRTLM" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

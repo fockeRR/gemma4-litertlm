@@ -1,0 +1,9 @@
+org.gradle.jvmargs=-Xmx2048m -Dfile.encoding=UTF-8
+android.useAndroidX=true
+kotlin.code.style=official
+android.nonTransitiveRClass=true
+
+# HuggingFace token for model download (get yours at https://huggingface.co/settings/tokens)
+# Gemma 4 E2B is Apache 2.0 so the token is OPTIONAL — leave blank to download without auth.
+# If you need it for other gated models, paste your token here.
+HF_TOKEN=
